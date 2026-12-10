@@ -12,6 +12,7 @@
 
 ## About Me
 
+- Delivery Analyst @ Deloitte, working on ServiceNow development
 - I'm currently working on **MustardSeed - Personal Finance App**
 - I'm currently learning **Full Stack Development with JS**
 - I am interested in **System Design**, **Data Science**, and **Data Engineering**
